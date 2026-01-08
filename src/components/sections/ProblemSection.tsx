@@ -154,9 +154,9 @@ export function ProblemSection() {
           className="mt-12 text-center"
         >
           <p className="text-lg text-secondary-700">
-            Late payments aren't just annoying —{" "}
+            Late payments aren&apos;t just annoying —{" "}
             <span className="text-amber-600 font-semibold">
-              they're operationally dangerous.
+              they&apos;re operationally dangerous.
             </span>
           </p>
         </motion.div>

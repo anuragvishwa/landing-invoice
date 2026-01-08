@@ -1,5 +1,6 @@
 "use client";
 
+import { ReactNode } from "react";
 import { motion } from "framer-motion";
 import { Badge } from "@/components/ui/badge";
 import { fadeInUp, staggerContainer } from "@/lib/animations";
@@ -8,8 +9,8 @@ import { cn } from "@/lib/utils";
 interface SectionHeadingProps {
   badge?: string;
   badgeVariant?: "default" | "secondary" | "warning" | "success";
-  title: string;
-  description?: string;
+  title: ReactNode;
+  description?: ReactNode;
   align?: "left" | "center";
   className?: string;
 }

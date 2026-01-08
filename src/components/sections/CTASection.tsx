@@ -147,7 +147,7 @@ export function CTASection() {
             className="text-lg text-secondary-400 mb-8 max-w-xl mx-auto"
           >
             Get collections on autopilot and see cash issues early.
-            Join hundreds of service businesses who've automated their collections.
+            Join hundreds of service businesses who&apos;ve automated their collections.
           </motion.p>
 
           {/* Steps preview */}

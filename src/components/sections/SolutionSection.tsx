@@ -73,7 +73,7 @@ export function SolutionSection() {
 
               {/* Description */}
               <p className="text-secondary-600 mb-6 leading-relaxed">
-                Professional follow-ups that don't sound robotic. Turn overdue
+                Professional follow-ups that don&apos;t sound robotic. Turn overdue
                 invoices into a clean, polite follow-up system.
               </p>
 
@@ -118,8 +118,8 @@ export function SolutionSection() {
                   </div>
                 </div>
                 <div className="text-sm text-secondary-600 bg-secondary-50 rounded-lg p-3">
-                  "Hi John, just a friendly reminder that invoice #1234 for
-                  $5,250 is now 7 days past due..."
+                  &quot;Hi John, just a friendly reminder that invoice #1234 for
+                  $5,250 is now 7 days past due...&quot;
                 </div>
               </div>
             </div>
