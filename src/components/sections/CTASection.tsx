@@ -205,20 +205,6 @@ export function CTASection() {
                 </a>
               </Button>
             </motion.div>
-            <Button
-              variant="outline"
-              size="xl"
-              className="border-white/20 text-white hover:bg-white/10"
-              asChild
-            >
-              <a
-                href="https://cal.com/anuragvishwa/invoice-15"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Start Free Trial
-              </a>
-            </Button>
           </motion.div>
 
           {/* Trust points */}
@@ -241,19 +227,6 @@ export function CTASection() {
             ))}
           </motion.div>
 
-          {/* Contact alternative */}
-          <motion.p
-            variants={fadeInUp}
-            className="mt-8 text-sm text-secondary-500"
-          >
-            Or email us at{" "}
-            <a
-              href="mailto:founder@yourdomain.com"
-              className="text-primary-400 hover:text-primary-300 transition-colors"
-            >
-              founder@yourdomain.com
-            </a>
-          </motion.p>
         </motion.div>
       </Container>
     </section>
